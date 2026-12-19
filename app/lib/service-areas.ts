@@ -12,6 +12,7 @@ export const serviceAreas: ServiceArea[] = [
   { slug: "saharsa", name: "Saharsa", state: "Bihar", focus: "uPVC windows and doors" },
   { slug: "supaul", name: "Supaul", state: "Bihar", focus: "uPVC windows and doors" },
   { slug: "munger", name: "Munger", state: "Bihar", focus: "uPVC windows and doors" },
+  { slug: "jamalpur", name: "Jamalpur", state: "Bihar", focus: "uPVC windows and doors" },
   { slug: "banka", name: "Banka", state: "Bihar", focus: "uPVC windows and doors" },
   { slug: "kishanganj", name: "Kishanganj", state: "Bihar", focus: "uPVC windows and doors" },
   { slug: "forbesganj", name: "Forbesganj", state: "Bihar", focus: "uPVC windows and doors" },

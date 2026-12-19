@@ -15,9 +15,16 @@ export const metadata: Metadata = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
+  "@id": `${SITE_URL}/#business`,
   name: "Mithila Window",
   url: SITE_URL,
   image: `${SITE_URL}/OG_image_mithila_window.png`,
+  sameAs: [
+    "https://www.instagram.com/mithilaupvc/",
+    "https://www.facebook.com/share/1AghV8i2Pd/",
+    "https://www.youtube.com/@MithilaWindow",
+    "https://g.co/kgs/pBhsALS",
+  ],
   telephone: "+91 93341 90113",
   email: "support@mithilawindow.in",
   address: {
@@ -100,7 +107,7 @@ export default function Home() {
           <h2>Made for homes<br /><em>across the region.</em></h2>
           <p>Mithila Window is a trusted name for premium uPVC windows, uPVC doors, invisible grills, and mosquito mesh sliding systems, serving residential and commercial clients across Bihar and Jharkhand.</p>
           <p>From our base in <strong>Bhagalpur</strong>, we provide fabrication, supply and installation across Bihar, including the Kosi belt and surrounding regions. In Jharkhand, we list service locations in the Santhal Pargana region and nearby areas. Contact us to confirm availability for your exact project address.</p>
-          <p>Explore local information for uPVC doors in <strong>Purnia</strong>, modern window solutions in <strong>Katihar</strong>, and the other towns we serve. Mithila Window offers made-to-measure systems, professional installation and up to 15 years of warranty, with terms depending on the selected system.</p>
+          <p>Explore local information for uPVC doors and windows in <strong>Bhagalpur</strong>, <strong>Purnia</strong>, <strong>Katihar</strong>, <strong>Saharsa</strong>, <strong>Supaul</strong>, <strong>Munger</strong>, <strong>Jamalpur</strong>, <strong>Banka</strong>, <strong>Kishanganj</strong>, <strong>Forbesganj</strong>, <strong>Araria</strong>, <strong>Madhepura</strong>, <strong>Begusarai</strong>, <strong>Khagaria</strong>, <strong>Dumka</strong>, <strong>Sahibganj</strong>, <strong>Deoghar</strong>, <strong>Godda</strong>, and <strong>Pakur</strong>. Mithila Window offers made-to-measure systems, professional installation and up to 15 years of warranty, with terms depending on the selected system.</p>
           <p>No matter where you are located in Bihar or Jharkhand, our team works to ensure timely delivery, precise fitting, and reliable after-sales service for homes, apartments, offices, and commercial projects. Confirm service availability for your location with our team.</p>
           <nav className="related-links service-area-links" aria-label="Browse Mithila Window service areas">
             {serviceAreas.map((area) => (
