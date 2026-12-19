@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = "https://mithilawindow.in";
+export const SITE_URL = "https://www.mithilawindow.in";
 export const OG_IMAGE = "/OG_image_mithila_window.png";
 
 export const regionalKeywords = [
