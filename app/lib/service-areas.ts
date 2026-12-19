@@ -6,6 +6,7 @@ export type ServiceArea = {
 };
 
 export const serviceAreas: ServiceArea[] = [
+  { slug: "bhagalpur", name: "Bhagalpur", state: "Bihar", focus: "uPVC windows and doors" },
   { slug: "purnia", name: "Purnia", state: "Bihar", focus: "uPVC doors and windows" },
   { slug: "katihar", name: "Katihar", state: "Bihar", focus: "modern window solutions" },
   { slug: "saharsa", name: "Saharsa", state: "Bihar", focus: "uPVC windows and doors" },

@@ -29,7 +29,6 @@ export const metadata: Metadata = {
     "made-to-measure windows and doors in Bihar",
   ],
   applicationName: "Mithila Window",
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     siteName: "Mithila Window",

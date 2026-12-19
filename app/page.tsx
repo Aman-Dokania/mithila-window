@@ -1,11 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { SiteHeader } from "./components/site-header";
 import { GoogleReviews } from "./components/google-reviews";
 import { ContactRequestForm } from "./contact/contact-request-form";
 import { products } from "./lib/products";
 import { serviceAreas, serviceAreaPath } from "./lib/service-areas";
 import { SITE_URL } from "./lib/seo";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
